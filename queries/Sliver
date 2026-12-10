@@ -1,1 +1,1 @@
-issuer.commonname:"operators" subject.commonname:"multiplayer"
+tls.issuer.common_name="operators" and tls.subject.common_name="multiplayer"

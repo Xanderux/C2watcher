@@ -1,1 +1,1 @@
-issuer.commonname:'Major Cobalt Strike'
+tls.issuer.common_name="Major Cobalt Strike"

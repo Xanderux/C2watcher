@@ -11,10 +11,16 @@ jobs:
     environment: github
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
-      - name: Make uncover executable
-        run: chmod +x .github/bin/uncover
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.25'
+          cache: false
+
+      - name: Install uncover
+        run: go install github.com/projectdiscovery/uncover/cmd/uncover@253ec1d61e931be8f92ca467161dfc53da7787c8
 
       - name: Set up Git
         run: |
@@ -23,7 +29,7 @@ jobs:
 
       - name: Run binary and generate data
         env:
-          ONYPHE_API_KEY: ${{ secrets.ONYPHE_API_KEY }}
+          MODAT_API_KEY: ${{ secrets.MODAT_API_KEY }}
         run: |
           chmod +x ./generate.sh
           ./generate.sh

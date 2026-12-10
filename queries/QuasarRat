@@ -1,1 +1,1 @@
-issuer.commonname:'Quasar Server CA'
+tls.issuer.common_name="Quasar Server CA"

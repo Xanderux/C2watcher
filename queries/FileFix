@@ -1,1 +1,1 @@
-data:"Open+File+Explorer" data:"powershell"
+http.body~"Open File Explorer" and http.body~"powershell"
