@@ -1,1 +1,1 @@
-app.http.bodymd5:"e31270c0cc94050431673ae97855b8fe"
+http.body_sha256=af98111ef3078ab381b276c64d8c1bcd9e6a9bd1534ea10c57b716763fe86941 or http.headers: (key = "Server" and value = "AdaptixC2")

@@ -1,1 +1,1 @@
-app.http.title:"Burp+Suite+Enterprise+Edition"
+http.title~"Burp Suite Enterprise Edition"

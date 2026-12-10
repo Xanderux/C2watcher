@@ -1,1 +1,1 @@
-app.http.title:"Авторизация" data:"Lazarus+Stealer"
+http.title~"Авторизация" and http.body~"Lazarus Stealer"

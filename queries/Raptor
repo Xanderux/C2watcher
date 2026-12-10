@@ -1,1 +1,1 @@
-app.http.title:"RAPTOR" data:"RAPTOR+Login+Panel"
+http.title~"RAPTOR" and http.body~"RAPTOR Login Panel"

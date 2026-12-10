@@ -1,33 +1,35 @@
 ## C2watcher
 
-**C2watcher** is a lightweight and automated threat intelligence tool designed to track and monitor Command and Control (C2) infrastructures on a daily basis using Onyphe's powerful API.
+**C2watcher** is a lightweight and automated threat intelligence tool designed to track and monitor Command and Control (C2) infrastructures on a daily basis using [Modat Magnify](https://magnify.modat.io)'s API, through [uncover](https://github.com/projectdiscovery/uncover).
 
-The tool leverages Onyphe queries to detect new or active C2 panels across the web and stores the results in a structured and searchable format for further analysis or alerting.
+The tool leverages Modat queries to detect new or active C2 panels across the web and stores the results in a structured and searchable format for further analysis or alerting.
 
 ## 📦 Features
 
 - Daily execution via GitHub Actions
-- Customizable Onyphe queries
+- Customizable Modat queries
 - Result storage in flat files for easy integration
 - Easily extensible with new detection rules
 
 ## 📁 Project Structure
 
-- `queries/` – This folder contains Onyphe search rules, each defined in a separate file. These rules are used to detect Command and Control (C2) infrastructure.
+- `queries/` – This folder contains Modat search rules, each defined in a separate file. These rules are used to detect Command and Control (C2) infrastructure.
 
 - `data/` – This directory stores the daily results of the executed queries. A data file is only created or updated if at least one new C2 infrastructure is detected on that day. This ensures the repository remains clean and focused on relevant findings.
 
 
 ## 🙏 Acknowledgments
 
-Special thanks to [Onyphe](https://www.onyphe.io/) for generously providing a license that powers this project. Their API and infrastructure are crucial for detecting and analyzing C2 activities across the internet.
+Special thanks to [Modat](https://www.modat.io/) for providing the API access that powers this project.
+
+Thanks to [Onyphe](https://www.onyphe.io/), which powered this project until early 2026: data collected until then comes from Onyphe.
 
 ## 🤝 Contributing
 
 Contributions are welcome! To add a new detection rule:
 
 1. Create a new file in the `queries/` directory.
-2. The file should contain a valid [Onyphe](https://www.onyphe.io/) search syntax.
+2. The file should contain one valid [Modat Magnify](https://magnify.modat.io) service query, for example `http.title~"Evilginx | Login"`, `tls.issuer.common_name="Major Cobalt Strike"` or `http.body_sha256=<sha256>`.
 3. Make a pull request with a descriptive name and rationale for the added rule.
 
 Please ensure your query is effective, non-redundant, and does not generate excessive noise.
